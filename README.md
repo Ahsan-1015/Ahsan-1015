@@ -34,8 +34,8 @@ const ahsan = {
 | :-- | :-- |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS"/> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" alt="Node.js, Express, MongoDB, MySQL, Firebase"/> |
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,c" alt="Python, C++, C"/> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,threejs" alt="Git, GitHub, VS Code, Figma, Postman, Three.js"/> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,c,java" alt="Python, C++, C, Java"/> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,threejs,redis" alt="Git, GitHub, VS Code, Figma, Postman, Three.js, Redis"/> |
 
 ## How I Work
 
