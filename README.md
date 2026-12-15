@@ -5,13 +5,14 @@
   <a href="https://www.linkedin.com/in/ahsan-habibdev/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=3ddc97" alt="LinkedIn"/></a>
   <a href="mailto:aaaa.ahshanhabib@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3ddc97" alt="Email"/></a>
   <a href="https://www.facebook.com/ahshanhabibraj.ahshan"><img src="https://img.shields.io/badge/Facebook-0d1117?style=for-the-badge&logo=facebook&logoColor=3ddc97" alt="Facebook"/></a>
-</p>
+  <img align="right" src="https://komarev.com/ghpvc/?username=Ahsan-1015&style=for-the-badge&color=3ddc97&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile views"/>
+  
+
 
 ## About
 
 I'm a Computer Science & Engineering student building full-stack web apps with **React, TypeScript, Next.js and Node.js**. I'm looking for a **software engineering / frontend internship**, and I'm open to collaboration.
 
-**Portfolio:** [aura-ahsandev.me](https://www.aura-ahsandev.me/)
 
 ```ts
 const ahsan = {
@@ -46,11 +47,6 @@ const ahsan = {
 - **Mobile first:** design for the small screen, then scale up
 - **Ship, then improve:** a working version first, polish after
 
-## Profile Views
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ahsan-1015&style=for-the-badge&color=3ddc97&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
 
 ## GitHub Activity
 
