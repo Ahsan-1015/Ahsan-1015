@@ -32,13 +32,6 @@ const ahsan = {
 | :-- | :-- | :-- |
 | BSc in Computer Science & Engineering | System Design, PostgreSQL, Supabase, Flutter, AI integration | Software / Frontend internship |
 
-## Featured Projects
-
-| Project | What it is |
-| :-- | :-- |
-| **UnityBlood** | Blood donor management platform |
-| **WhereIsIt** | Lost-and-found platform |
-| **World Cup 2026 3D Experience** | Scroll-driven Three.js scene with a rotating trophy and 3D pitch |
 
 ## Tech Stack
 
@@ -48,6 +41,45 @@ const ahsan = {
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" alt="Node.js, Express, MongoDB, MySQL, Firebase"/> |
 | **Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,c" alt="Python, C++, C"/> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,threejs" alt="Git, GitHub, VS Code, Figma, Postman, Three.js"/> |
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+<h3>Ramchandrapur Ekota Club</h3>
+<p>A digital management platform for a community club in Pabna, Bangladesh.</p>
+<ul><li>Public site with live stats, blood donor search and a financial ledger</li><li>Role-based dashboard with 7 roles for members, finance, events and voting</li><li>Redis caching with an in-memory fallback</li></ul>
+<p><code>Next.js</code> <code>NestJS</code> <code>MongoDB</code> <code>Redis</code> <code>TypeScript</code> <code>Turborepo</code></p>
+<p><a href="https://ramchandrapur-ekota-club-web.vercel.app">Live demo</a> · <a href="https://github.com/Ahsan-1015/ramchandrapur-ekota-club">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+<h3>Project Management SaaS</h3>
+<p>A Trello and Asana style app where teams plan projects and track tasks together.</p>
+<ul><li>Kanban board with drag and drop, priorities, deadlines and comments</li><li>Realtime updates and notifications with Socket.io</li><li>Team invites with roles, global search, file uploads and dark mode</li></ul>
+<p><code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Socket.io</code></p>
+<p><a href="https://life-flow-pro.vercel.app">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+<h3>UnityBlood</h3>
+<p>A blood donation and community support platform.</p>
+<ul><li>Browse, submit and manage blood donation requests</li><li>Blog, funding section and an admin dashboard for users, requests and content</li><li>Light and dark theme, Lighthouse score 95+</li></ul>
+<p><code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>DaisyUI</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></p>
+<p><a href="https://unity-blood-eta.vercel.app">Live demo</a> · <a href="https://github.com/Ahsan-1015/UnityBlood">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+<h3>World Cup 2026 3D Experience</h3>
+<p>A cinematic scroll experience built around the FIFA World Cup 2026.</p>
+<ul><li>Rotating 3D trophy and a 3D football pitch</li><li>Camera that travels along a path as you scroll</li></ul>
+<p><code>Three.js</code></p>
+    </td>
+  </tr>
+</table>
+
+<sub>Also built: WhereIsIt, a lost-and-found platform.</sub>
+
 
 ## My Roadmap
 
