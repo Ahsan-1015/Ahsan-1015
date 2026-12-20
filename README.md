@@ -35,12 +35,37 @@ const ahsan = {
 
 ## Tech Stack
 
-| Area | Tools |
-| :-- | :-- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" alt="Node.js, Express, MongoDB, MySQL, Firebase"/> |
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,c" alt="Python, C++, C"/> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,threejs" alt="Git, GitHub, VS Code, Figma, Postman, Three.js"/> |
+<table width="100%">
+  <tr>
+    <td valign="middle" align="left">
+<table>
+  <tr>
+    <th align="left" width="110">Area</th>
+    <th align="left">Tools</th>
+  </tr>
+    <tr>
+      <td><b>Frontend</b></td>
+      <td><img height="48" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS"/></td>
+    </tr>
+    <tr>
+      <td><b>Backend</b></td>
+      <td><img height="48" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" alt="Node.js, Express, MongoDB, MySQL, Firebase"/></td>
+    </tr>
+    <tr>
+      <td><b>Languages</b></td>
+      <td><img height="48" src="https://skillicons.dev/icons?i=python,cpp,c" alt="Python, C++, C"/></td>
+    </tr>
+    <tr>
+      <td><b>Tools</b></td>
+      <td><img height="48" src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,threejs" alt="Git, GitHub, VS Code, Figma, Postman, Three.js"/></td>
+    </tr>
+</table>
+</td>
+<td valign="middle" align="right" width="300">
+<img src="profile.svg" width="280" alt="Ahsan Habib, Full-Stack Developer"/>
+</td>
+  </tr>
+</table>
 
 ## Featured Projects
 
