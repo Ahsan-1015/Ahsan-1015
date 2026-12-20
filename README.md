@@ -53,11 +53,11 @@ const ahsan = {
     </tr>
     <tr>
       <td><b>Languages</b></td>
-      <td><img height="48" src="https://skillicons.dev/icons?i=python,cpp,c,java" alt="Python, C++, C,Java"/></td>
+      <td><img height="48" src="https://skillicons.dev/icons?i=python,cpp,c" alt="Python, C++, C"/></td>
     </tr>
     <tr>
       <td><b>Tools</b></td>
-      <td><img height="48" src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,threejs,redis" alt="Git, GitHub, VS Code, Figma, Postman, Three.js,Redis"/></td>
+      <td><img height="48" src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,threejs" alt="Git, GitHub, VS Code, Figma, Postman, Three.js"/></td>
     </tr>
 </table>
 </td>
@@ -71,35 +71,27 @@ const ahsan = {
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-<h3>Ramchandrapur Ekota Club</h3>
-<p>A digital management platform for a community club in Pabna, Bangladesh.</p>
-<ul><li>Public site with live stats, blood donor search and a financial ledger</li><li>Role-based dashboard with 7 roles for members, finance, events and voting</li><li>Redis caching with an in-memory fallback</li></ul>
-<p><code>Next.js</code> <code>NestJS</code> <code>MongoDB</code> <code>Redis</code> <code>TypeScript</code> <code>Turborepo</code></p>
-<p><a href="https://ramchandrapur-ekota-club-web.vercel.app">Live demo</a> · <a href="https://github.com/Ahsan-1015/ramchandrapur-ekota-club">Source code</a></p>
-    </td>
-    <td width="50%" valign="top">
-<h3>Project Management SaaS</h3>
-<p>A Trello and Asana style app where teams plan projects and track tasks together.</p>
-<ul><li>Kanban board with drag and drop, priorities, deadlines and comments</li><li>Realtime updates and notifications with Socket.io</li><li>Team invites with roles, global search, file uploads and dark mode</li></ul>
-<p><code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Socket.io</code></p>
-<p><a href="https://life-flow-pro.vercel.app">Live demo</a></p>
-    </td>
+<td width="50%" align="center" valign="top">
+<a href="https://ramchandrapur-ekota-club-web.vercel.app"><img src="project-club.svg" width="410" alt="Ramchandrapur Ekota Club: club management platform"/></a><br/>
+<sub>RBAC dashboard · Redis caching · Blood donor search</sub><br/>
+<a href="https://ramchandrapur-ekota-club-web.vercel.app">Live demo</a> · <a href="https://github.com/Ahsan-1015/ramchandrapur-ekota-club">Source code</a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://life-flow-pro.vercel.app"><img src="project-saas.svg" width="410" alt="Project Management SaaS: Kanban boards with realtime teamwork"/></a><br/>
+<sub>Drag-and-drop Kanban · Socket.io realtime · Team roles</sub><br/>
+<a href="https://life-flow-pro.vercel.app">Live demo</a>
+</td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-<h3>UnityBlood</h3>
-<p>A blood donation and community support platform.</p>
-<ul><li>Browse, submit and manage blood donation requests</li><li>Blog, funding section and an admin dashboard for users, requests and content</li><li>Light and dark theme, Lighthouse score 95+</li></ul>
-<p><code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>DaisyUI</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code></p>
-<p><a href="https://unity-blood-eta.vercel.app">Live demo</a> · <a href="https://github.com/Ahsan-1015/UnityBlood">Source code</a></p>
-    </td>
-    <td width="50%" valign="top">
-<h3>World Cup 2026 3D Experience</h3>
-<p>A cinematic scroll experience built around the FIFA World Cup 2026.</p>
-<ul><li>Rotating 3D trophy and a 3D football pitch</li><li>Camera that travels along a path as you scroll</li></ul>
-<p><code>Three.js</code></p>
-    </td>
+<td width="50%" align="center" valign="top">
+<a href="https://unity-blood-eta.vercel.app"><img src="project-unityblood.svg" width="410" alt="UnityBlood: blood donation and support platform"/></a><br/>
+<sub>Donation requests · Admin dashboard · Lighthouse 95+</sub><br/>
+<a href="https://unity-blood-eta.vercel.app">Live demo</a> · <a href="https://github.com/Ahsan-1015/UnityBlood">Source code</a>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="project-worldcup.svg" width="410" alt="World Cup 2026: cinematic 3D scroll experience"/><br/>
+<sub>Rotating trophy · 3D pitch · Scroll-driven camera</sub>
+</td>
   </tr>
 </table>
 
