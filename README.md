@@ -53,11 +53,11 @@ const ahsan = {
     </tr>
     <tr>
       <td><b>Languages</b></td>
-      <td><img height="48" src="https://skillicons.dev/icons?i=python,cpp,c" alt="Python, C++, C"/></td>
+      <td><img height="48" src="https://skillicons.dev/icons?i=python,cpp,c,java" alt="Python, C++, C,Java"/></td>
     </tr>
     <tr>
       <td><b>Tools</b></td>
-      <td><img height="48" src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,threejs" alt="Git, GitHub, VS Code, Figma, Postman, Three.js"/></td>
+      <td><img height="48" src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,threejs,redis" alt="Git, GitHub, VS Code, Figma, Postman, Three.js,Redis"/></td>
     </tr>
 </table>
 </td>
