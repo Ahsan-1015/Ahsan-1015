@@ -16,15 +16,7 @@
 
 I'm a Computer Science & Engineering student building full-stack web apps with **React, TypeScript, Next.js and Node.js**. I'm looking for a **software engineering / frontend internship**, and I'm open to collaboration.
 
-```ts
-const ahsan = {
-  role: "Full-Stack Developer",
-  studies: "Computer Science & Engineering",
-  stack: ["React", "TypeScript", "Next.js", "Node.js", "Firebase"],
-  learning: ["System Design", "PostgreSQL", "AI Integration"],
-  lookingFor: "Software / Frontend Internship",
-};
-```
+<img src="about.svg" width="100%" alt="about.ts: Ahsan Habib, Full-Stack Developer from Bangladesh, studying Computer Science and Engineering, looking for a software or frontend internship"/>
 
 ## Right Now
 
