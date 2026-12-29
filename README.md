@@ -16,7 +16,7 @@
 
 I'm a Computer Science & Engineering student building full-stack web apps with **React, TypeScript, Next.js and Node.js**. I'm looking for a **software engineering / frontend internship**, and I'm open to collaboration.
 
-<img src="about.svg" width="100%" alt="about.ts: Ahsan Habib, Full-Stack Developer from Bangladesh, studying Computer Science and Engineering, looking for a software or frontend internship"/>
+<img src="about.svg" width="100%" alt="about.ts: Ahsan Habib, Full-Stack Software Enginner from Bangladesh, studying Computer Science and Engineering, looking for a software or frontend internship"/>
 
 ## Right Now
 
